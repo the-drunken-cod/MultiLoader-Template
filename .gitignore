@@ -5,6 +5,7 @@ bin
 .metadata
 .classpath
 .project
+neoforge/.eclipse/
 
 # idea
 out
@@ -19,6 +20,13 @@ build
 .gradle
 
 # other
+.gzoltar
 eclipse
 run
 runs
+
+# local-only version overrides
+versions/*.local.properties
+
+# environment secrets
+.env
