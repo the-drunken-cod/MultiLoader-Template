@@ -1,3 +1,7 @@
+# datagen (excluded until release)
+fabric/src/generated/
+neoforge/src/generated/
+
 # eclipse
 bin
 *.launch
@@ -18,12 +22,20 @@ out
 # gradle
 build
 .gradle
+**/generated/resources/.cache/
+fabric/run-data/
+neoforge/run-data/
 
 # other
 .gzoltar
 eclipse
 run
 runs
+generated/
+*.ignore.*
+*.ignore
+*.log
+common/logs/
 
 # local-only version overrides
 versions/*.local.properties

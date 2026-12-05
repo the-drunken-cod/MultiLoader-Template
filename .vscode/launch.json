@@ -40,7 +40,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dfactory_symbols%%C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003d#REPLACE_ID%%C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
@@ -61,7 +61,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dfactory_symbols%%C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003d#REPLACE_ID%%C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
@@ -82,7 +82,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dfactory_symbols%%C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003d#REPLACE_ID%%C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",

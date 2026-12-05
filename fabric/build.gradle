@@ -30,6 +30,7 @@ loom {
             if (project.findProperty('fabric_debug') == 'true') {
                 vmArgs '-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=*:5005'
             }
+            vmArgs project.game_jvm_args.split(' ')
         }
         server {
             server()
@@ -49,4 +50,9 @@ loom {
             runDir 'build/datagen'
         }
     }
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    exclude '.cache'
 }
