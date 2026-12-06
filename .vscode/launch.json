@@ -63,7 +63,7 @@
         "@C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\build\\moddev\\dataRunVmArgs.txt",
         "-Dfml.modFolders\u003d#REPLACE_ID%%C:\\Users\\sven1\\code\\cod\\MultiLoader-Template\\neoforge\\bin\\main"
       ],
-      "cwd": "${workspaceFolder}\\neoforge\\run",
+      "cwd": "${workspaceFolder}\\neoforge\\run-data",
       "console": "internalConsole",
       "shortenCommandLine": "none"
     },
